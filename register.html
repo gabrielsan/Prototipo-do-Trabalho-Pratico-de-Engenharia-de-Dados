@@ -1,0 +1,62 @@
+<html lang="en">
+
+<head>
+    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+        injectIntoGlobalHook(window);
+        window.$RefreshReg$ = () => { };
+        window.$RefreshSig$ = () => (type) => type;</script>
+
+    <script type="module" src="/@vite/client"></script>
+
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/vite.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Castor Financeiro</title>
+    <link href="css/style.css" rel="stylesheet"/>
+</head>
+
+<body>
+    <div id="root">
+        <div class="altura col">
+            <div class="bg-green d-flex flex-column align-items-center text-center">
+                <div class="container"><img alt="Castor Logo" class="my-5 pt-5 w-50" src="./pictures/logo-cadastro.png">
+                    <h2 class="impact-text text-tam">Assuma o controle de suas finanças de forma definitiva!</h2>
+                    <h4 class="fw-light mt-4 mb-5 text-tam">Cuidar do seu dinheiro pode ser simples. Com o Castor, você
+                        organiza e planeja sua vida financeira em um único lugar.</h4>
+                </div>
+            </div>
+            <div class="bg-purple">
+                <div class="container">
+                    <div class="d-flex flex-column justify-content-center align-items-center">
+                        <h2 class="text-center my-5">Cadastre-se em nosso sistema!</h2>
+                        <div class="w-75 rounded-4 fw-bold card">
+                            <div class="card-body">
+                                <form class="text-start">
+                                    <div class="mt-3"><label class="form-label" for="formNome">Nome</label><input
+                                            required="" id="formNome" class="form-control" type="text" value=""></div>
+                                    <div class="mt-3"><label class="form-label" for="formEmail">E-mail</label><input
+                                            required="" id="formEmail" class="form-control" type="email" value=""></div>
+                                    <div class="mt-3"><label class="form-label" for="formPassword">Senha</label><input
+                                            required="" id="formPassword" class="form-control" type="password" value="">
+                                    </div>
+                                    <div class="mt-3"><label class="form-label" for="formConfirmPassword">Confirmação de
+                                            senha</label><input required="" id="formConfirmPassword"
+                                            class="form-control" type="password" value=""></div>
+                                    <div class="d-flex justify-content-center"><button type="submit"
+                                            class="mt-4 mb-3 w-50 rounded-5 bg-green btn btn-primary"><b>Criar
+                                                Conta</b></button></div>
+                                </form>
+                            </div>
+                        </div>
+                        <a href="login.html" class="link-btn"> <button class="btn btn-link">Voltar para o Login</button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+
+
+</body>
+
+</html>

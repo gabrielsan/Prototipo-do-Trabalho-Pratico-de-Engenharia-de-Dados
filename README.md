@@ -1,5 +1,5 @@
 # Universidade Federal de Lavras
-# Grupo: Gabriel Santos Silva, Marco Antonio Maia e Vitor Gabriel
+# Grupo: Gabriel Santos Silva, Marco Antonio Maia e Vitor Gabriel.
 
 # 💻 Protótipo Desenvolvido com HTML e CSS
 

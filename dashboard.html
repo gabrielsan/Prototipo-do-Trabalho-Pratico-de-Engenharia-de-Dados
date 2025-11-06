@@ -1,0 +1,95 @@
+<html lang="en">
+<head>
+
+<script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+        injectIntoGlobalHook(window);
+        window.$RefreshReg$ = () => { };
+        window.$RefreshSig$ = () => (type) => type;</script>
+<script src="/@vite/client" type="module"></script>
+<meta charset="utf-8"/>
+<link href="/vite.svg" rel="icon" type="image/svg+xml"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Castor Financeiro</title>
+
+
+
+
+
+
+<link href="css/style.css" rel="stylesheet"/></head>
+<body>
+<div id="root">
+<nav class="custom-navbar navbar navbar-expand-lg navbar-light">
+<div class="container"><a class="d-flex align-items-center navbar-brand" data-discover="true" href="/dashboard.html"><img alt="Castor Financeiro Logo" class="navbar-logo" src="./pictures/logo-navbar.png"/>
+</a><button aria-controls="basic-navbar-nav" aria-label="Toggle navigation" class="navbar-toggler collapsed" type="button"><span class="navbar-toggler-icon"></span></button>
+<div class="navbar-collapse collapse" id="basic-navbar-nav">
+<div class="mx-auto navbar-nav"><a class="nav-link" data-discover="true" href="/dashboard.html"><svg class="mb-1 me-1" fill="currentColor" height="1em" stroke="currentColor" stroke-width="0" viewbox="0 0 16 16" width="1em" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h1v15h15v1H0zm10 3.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V4.9l-3.613 4.417a.5.5 0 0 1-.74.037L7.06 6.767l-3.656 5.027a.5.5 0 0 1-.808-.588l4-5.5a.5.5 0 0 1 .758-.06l2.609 2.61L13.445 4H10.5a.5.5 0 0 1-.5-.5" fill-rule="evenodd">
+</path>
+</svg> Dashboard</a><a class="nav-link" data-discover="true" href="/categorias.html"><svg class="mb-1" fill="currentColor" height="20" stroke="currentColor" stroke-width="0" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
+<g id="Shopping_Tag">
+<g>
+<path d="M20.605,5.988a2.8,2.8,0,0,0-2.6-2.59l-4.56-.32a2.842,2.842,0,0,0-2.17.81L3.9,11.278a2.794,2.794,0,0,0,0,3.95l4.87,4.88a2.8,2.8,0,0,0,3.96,0l7.38-7.39a2.779,2.779,0,0,0,.81-2.17ZM12.015,19.4a1.8,1.8,0,0,1-2.54,0l-4.87-4.87a1.793,1.793,0,0,1,0-2.55l1.17-1.17,7.42,7.42Zm7.38-7.38-5.5,5.5L6.485,10.1l5.5-5.5a1.786,1.786,0,0,1,1.27-.53c.04,0,.08.01.12.01l4.56.32a1.8,1.8,0,0,1,1.67,1.66l.32,4.56A1.829,1.829,0,0,1,19.4,12.018Z">
+</path>
+<circle cx="17" cy="6.999" r="0.862"></circle>
+</g>
+</g>
+</svg> Categorias</a><a class="nav-link" data-discover="true" href="/transacoes.html"><svg class="mb-1" fill="none" height="1em" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="1em" xmlns="http://www.w3.org/2000/svg">
+<path d="M17 3v6"></path>
+<path d="M10 18l-3 3l-3 -3"></path>
+<path d="M7 21v-18"></path>
+<path d="M20 6l-3 -3l-3 3"></path>
+<path d="M17 21v-2"></path>
+<path d="M17 15v-2"></path>
+</svg> Transações</a><a class="nav-link" data-discover="true" href="/relatorios.html"><svg class="me-1 mb-1" fill="currentColor" height="1em" stroke="currentColor" stroke-width="0" viewbox="0 0 16 16" width="1em" xmlns="http://www.w3.org/2000/svg">
+<path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2M9.5 3A1.5 1.5 0 0 0 11 4.5h2V9H3V2a1 1 0 0 1 1-1h5.5zM3 12v-2h2v2zm0 1h2v2H4a1 1 0 0 1-1-1zm3 2v-2h7v1a1 1 0 0 1-1 1zm7-3H6v-2h7z">
+</path>
+</svg>Relatórios</a></div>
+<div class="dropdown" id="basic-nav-dropdown" title="Usuário"><button aria-expanded="false" class="d-flex align-items-center dropdown-toggle btn btn-light" id="dropdown-basic" type="button">
+<p class="mb-0 me-2 d-flex">Nome do Usuário</p>
+</button></div>
+</div>
+</div>
+</nav>
+<div style="min-height: 100vh;">
+<div class="container mt-5">
+<div class="d-flex align-items-center row">
+<div class="col">
+<h2>Dashboard</h2>
+</div>
+<div class="d-flex justify-content-end col"><button class="btn btn-primary" type="button">
+<div class="d-flex align-content-center"><svg class="m-2 p-0" fill="none" height="1em" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="1em" xmlns="http://www.w3.org/2000/svg">
+<path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+<path d="M3 3v5h5"></path>
+<path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"></path>
+<path d="M16 16h5v5"></path>
+</svg>
+<p class="m-0 mt-1 me-2 p-0">Atualizar</p>
+</div>
+</button></div>
+</div>
+<div class="d-flex justify-content-end mb-3"></div>
+<div class="row">
+<div class="card">
+<div class="col-md-12 mb-3">
+<h3 class="mt-3">Receitas vs Despesas (Mensal)</h3><canvas height="329" role="img" style="display: block; box-sizing: border-box; height: 329px; width: 658px;" width="658"></canvas>
+</div>
+</div>
+</div>
+<div class="card mt-5 p-4">
+<div class="row justify-content-center">
+<div class="col-md-6 mb-3">
+<h3 class="text-center">Transações por Categoria (Quantidade)</h3><canvas height="311" role="img" style="display: block; box-sizing: border-box; height: 311px; width: 311px;" width="311"></canvas>
+</div>
+<div class="col-md-6 mb-3">
+<h3 class="text-center">Transações por Categoria (Valor)</h3><canvas height="311" role="img" style="display: block; box-sizing: border-box; height: 311px; width: 311px;" width="311"></canvas>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-gray mt-5 d-flex justify-content-center p-3">© 2025 Direitos Reservados | Castor Financeiro</div>
+</div>
+<script src="/src/main.tsx" type="module"></script>
+</body>
+</html>
