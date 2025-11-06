@@ -1,11 +1,10 @@
-# Universidade Federal de Lavras
-# Grupo: Gabriel Santos Silva, Marco Antonio Maia e Vitor Gabriel.
-
 # 💻 Protótipo Desenvolvido com HTML e CSS
 
 Este repositório contém o código-fonte de um projeto simples, desenvolvido exclusivamente com HTML e CSS para o Projeto Prático da Disciplina de Engenharia de Software.
 
 Não há dependências complexas ou necessidade de instalação de pacotes (como Node.js, Python, etc.).
+Universidade Federal de Lavras
+Grupo: Gabriel Santos Silva, Marco Antonio Maia e Vitor Gabriel.
 
 ## 🚀 Como Visualizar e Testar
 
